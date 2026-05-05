@@ -4,11 +4,7 @@ Got it — here is your **complete, clean, exam-ready reference** with
 ✔ ALL commands
 ✔ EXACT order
 ✔ CLEAR separation (CMD / Jenkins / WSL)
-
-👉 You can **directly follow this during exam** — nothing missing.
-
 ---
-
 # 📘 **PROGRAM 8 — CI/CD USING JENKINS + ANSIBLE (FULL REFERENCE)**
 
 ---
@@ -371,49 +367,11 @@ mv /mnt/c/Users/SHEKAR\ H/student-app/student-app/target/test.jar /mnt/c/Users/S
 
 ---
 
-# 💬 VIVA QUESTIONS
 
-**CI/CD?**
-Continuous Integration & Deployment
-
-**Jenkins?**
-Build automation tool
-
-**Ansible?**
-Deployment tool
-
-**Artifact?**
-Output file (JAR)
-
----
-
-# 🏁 CONCLUSION
-
-The CI/CD pipeline is successfully implemented using Jenkins for building and Ansible for deployment.
-
----
-
-# 🔥 FINAL EXAM LINE
-
-```text
 Build in Jenkins → Deploy using Ansible → Verified in Linux
 ```
 
----
 
-👉 This is **complete — nothing missing**
-👉 You can **revise only this and write full program**
-
----
-
-If you want:
-👉 I can convert this into **perfect record writing format (with headings & diagrams)**
-
-
-Good — this is the **last thing examiner checks** 👍
-I’ll give you **exact final verification steps (short + important)**
-
----
 
 # ✅ FINAL VERIFICATION (DO THIS AT END)
 
@@ -473,43 +431,3 @@ In browser:
 BUILD SUCCESS
 ```
 
----
-
-# 🎯 WHAT EXAMINER EXPECTS TO SEE
-
-✔ Jenkins → BUILD SUCCESS
-✔ JAR file created
-✔ Ansible → deployed
-✔ File exists in `/tmp/deployments`
-✔ Info file created
-
----
-
-# 🧠 FINAL CHECKLINE
-
-```text
-Jenkins build ✔
-JAR created ✔
-WSL access ✔
-Ansible run ✔
-Files verified ✔
-```
-
----
-
-# 💬 FINAL LINE TO SAY
-
-> “The artifact was successfully built using Jenkins and deployed using Ansible, and the deployment was verified.”
-
----
-
-# 🏁 DONE
-
-👉 If all above outputs match →
-👉 **Program 8 = FULL MARKS READY 💯**
-
----
-
-If you want next:
-👉 Program 9
-👉 OR viva cheat sheet (1 page)
