@@ -238,6 +238,8 @@ Save → CTRL+X → Y → Enter
 
 ```bash
 nano deploy-artifact.yml
+
+nano playbook.yml
 ```
 
 Paste:
@@ -296,6 +298,10 @@ Save → CTRL+X → Y → Enter
 
 ```bash
 ansible-playbook -i ~/inventory.ini deploy-artifact.yml
+
+or
+
+ansible-playbook -i ~/inventory.ini playbook.yml
 ```
 
 ---
